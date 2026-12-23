@@ -1,0 +1,10 @@
+# Служебные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# НЕ коммитить секреты (см. README, раздел «Безопасность»)
+php/config.local.php
+.env

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Карта сайта добавляется после привязки домена:
+# Sitemap: https://ваш-домен.ru/sitemap.xml
