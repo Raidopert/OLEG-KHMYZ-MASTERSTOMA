@@ -1103,3 +1103,81 @@ a:hover { color: var(--gold); }
   .brand__logo { height: 48px; }
   .cta-band__inner .btn { width: 100%; }
 }
+
+/* ============ Прайс-таблица (прейскурант от 01.03.2026) ============ */
+.price-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.price-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.price-table th {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: left;
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--gold-line);
+  white-space: nowrap;
+}
+
+.price-table th:last-child,
+.price-table td:last-child { text-align: right; }
+
+.price-table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.price-table tbody tr:last-child td { border-bottom: 0; }
+
+.price-table td:first-child {
+  color: var(--muted);
+  white-space: nowrap;
+  width: 44px;
+}
+
+.price-table td:last-child {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--charcoal);
+  font-variant-numeric: tabular-nums;
+}
+
+.price-table__group td {
+  background: var(--gold-soft);
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: .02em;
+  padding: 11px 18px;
+}
+
+.price-table__note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 14px;
+  line-height: 1.55;
+}
+
+.req-note {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+  .price-table { font-size: 13.5px; }
+  .price-table th, .price-table td { padding: 10px 12px; }
+  .price-table__group td { padding: 9px 12px; }
+}
