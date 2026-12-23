@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+
+# Служебные каталоги и страницы не индексируются
+Disallow: /php/
+Disallow: /404.html
+
 # Карта сайта добавляется после привязки домена:
 # Sitemap: https://ваш-домен.ru/sitemap.xml

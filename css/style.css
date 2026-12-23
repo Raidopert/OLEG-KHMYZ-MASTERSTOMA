@@ -1181,3 +1181,63 @@ a:hover { color: var(--gold); }
   .price-table th, .price-table td { padding: 10px 12px; }
   .price-table__group td { padding: 9px 12px; }
 }
+
+
+/* ---------- Мессенджеры и соцсети (заглушки) ---------- */
+.soc-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.soc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #fff;
+  transition: color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.soc svg { width: 20px; height: 20px; }
+
+a.soc:hover { color: var(--gold-dark); border-color: var(--gold); transform: translateY(-2px); }
+
+.soc--soon { opacity: .45; cursor: default; }
+
+.footer .soc { border-color: rgba(255, 255, 255, 0.25); color: #D8D5CF; background: transparent; }
+.footer a.soc:hover { color: var(--gold-2); border-color: var(--gold-2); }
+
+.soc-list--big .soc { width: 54px; height: 54px; }
+.soc-list--big .soc svg { width: 25px; height: 25px; }
+.soc-list--big { margin-top: 24px; }
+
+/* ---------- Документы в подвале ---------- */
+.footer__docs { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.footer__docs a {
+  color: #8E8B86;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(142, 139, 134, 0.5);
+}
+.footer__docs a:hover { color: var(--gold-2); }
+
+/* ---------- Текстовые страницы (политика и т.п.) ---------- */
+.policy { max-width: 800px; }
+.policy h3 {
+  font-family: var(--serif);
+  font-size: 19px;
+  color: var(--charcoal);
+  margin: 30px 0 10px;
+}
+.policy p { line-height: 1.68; margin-bottom: 12px; }
+.policy ul, .policy ol { margin: 0 0 14px; padding-left: 22px; }
+.policy li { line-height: 1.6; margin-bottom: 7px; }
+.policy .policy-meta { font-size: 14px; color: var(--muted); }
