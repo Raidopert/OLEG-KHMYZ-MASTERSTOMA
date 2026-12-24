@@ -15,13 +15,13 @@
 <!-- ============================== ШАПКА ============================== -->
 <div class="topbar">
   <div class="container topbar__inner">
-    <a class="topbar__link" href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2052" target="_blank" rel="noopener">
+    <a class="topbar__link" aria-label="Адрес на Яндекс Картах" href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2050" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-      г.&nbsp;Ростов-на-Дону, Гвардейский пер., 52 — мы на Яндекс&nbsp;Картах
+      <span>г.&nbsp;Ростов-на-Дону, Гвардейский пер., 50</span>
     </a>
-    <a class="topbar__link" href="tel:+79185024545">
+    <a class="topbar__link" href="tel:+79185024545" aria-label="Телефон +7 918 502-45-45">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l1.8 4.3-2 1.6a13 13 0 0 0 6.3 6.3l1.6-2L20 16v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 7.2 2 2 0 0 1 5 5z"/></svg>
-      +7 (918) 502-45-45
+      <span>+7 (918) 502-45-45</span>
     </a>
   </div>
 </div>
@@ -39,16 +39,14 @@
 
     <nav class="nav" id="nav" aria-label="Основная навигация">
       <ul class="nav__list">
-        <li><a class="nav__link" href="index.html">Главная</a></li>
-        <li><a class="nav__link" href="about.html">О лаборатории</a></li>
-        <li><a class="nav__link" href="services.html">Услуги</a></li>
-        <li><a class="nav__link" href="gallery.html">Галерея работ</a></li>
-        <li><a class="nav__link" href="certificates.html">Сертификаты</a></li>
-        <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+        <li><a class="nav__link" href="index.html#advantages">Преимущества</a></li>
+        <li><a class="nav__link" href="index.html#services">Услуги и цены</a></li>
+        <li><a class="nav__link" href="index.html#certs">Дипломы</a></li>
+        <li><a class="nav__link" href="index.html#contacts">Контакты</a></li>
       </ul>
     </nav>
 
-    <a class="btn btn--primary btn--sm header__cta" href="contacts.html#order">Оставить заявку</a>
+    <a class="btn btn--primary btn--sm header__cta" href="index.html#contacts">Оставить заявку</a>
 
     <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
       <span></span><span></span><span></span>
@@ -63,10 +61,10 @@
     <div class="container page-hero__inner">
       <p class="eyebrow">Ошибка 404</p>
       <h1>Такой страницы нет</h1>
-      <p>Страница удалена, переименована или её адрес введён с ошибкой. Начните с главной — там прайс-лист, возможности лаборатории и контакты.</p>
-      <div class="hero__actions" style="justify-content: flex-start; margin-top: 26px;">
+      <p>Страница удалена или её адрес введён с ошибкой. Вернитесь на главную — там преимущества лаборатории, прайс-лист и форма заявки.</p>
+      <div class="hero__actions">
         <a class="btn btn--primary" href="index.html">На главную</a>
-        <a class="btn btn--ghost" href="contacts.html">Контакты</a>
+        <a class="btn btn--ghost" href="index.html#contacts">Контакты и заявка</a>
       </div>
     </div>
   </section>
@@ -80,9 +78,9 @@
       <div class="footer__bottom-inner">
         <nav class="footer__docs" aria-label="Документы и правовая информация">
           <a href="privacy-policy.html">Политика конфиденциальности</a>
-          <a href="services.html#pricelist">Прайс-лист не является публичной офертой</a>
+          <a href="index.html#services">Прайс-лист не является публичной офертой</a>
         </nav>
-        <p>ИП Хмыз Олег Викторович (Oleg Khmyz) · ИНН 610201777294 · ОГРНИП 319619600005442 · 344010, г.&nbsp;Ростов-на-Дону, Гвардейский пер., 52</p>
+        <p>ИП Хмыз Олег Викторович (Oleg Khmyz) · ИНН 610201777294 · ОГРНИП 319619600005442 · 344010, г.&nbsp;Ростов-на-Дону, Гвардейский пер., 50</p>
         <p>© <span id="year">2026</span> Oleg Khmyz · Стоматологическая техническая лаборатория. Все права защищены.</p>
       </div>
     </div>
