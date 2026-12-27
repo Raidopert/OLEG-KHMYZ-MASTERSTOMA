@@ -1,6 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Фавикон: стилизованный зуб в золоте лаборатории Oleg Khmyz -->
-  <path fill="#BC934F" d="M28 34 C28 18 40 10 50 13 C60 10 72 18 72 34 C72 47 65 53 63 66
-    C61 78 59 90 54 90 C49 90 50 74 50 68 C50 62 50 62 50 68 C50 74 51 90 46 90
-    C41 90 39 78 37 66 C35 53 28 47 28 34 Z"/>
+  <!-- Фавикон: циркониевый имплант Oleg Khmyz — коронка ZrO2 на золотом
+       основании с винтом из диоксида циркония. Палитра: золото + графит. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E2D31"/>
+      <stop offset="1" stop-color="#17171A"/>
+    </linearGradient>
+    <linearGradient id="zr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#F2ECDF"/>
+      <stop offset="1" stop-color="#D6CCB6"/>
+    </linearGradient>
+    <linearGradient id="au" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DDB86E"/>
+      <stop offset=".5" stop-color="#BC934F"/>
+      <stop offset="1" stop-color="#8F6B2C"/>
+    </linearGradient>
+    <clipPath id="screw">
+      <path d="M41.5 58 h17 v15 c0 8-4 13-8.5 13 s-8.5-5-8.5-13 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- фон: графитовый скруглённый квадрат с золотой окантовкой -->
+  <rect width="100" height="100" rx="22" fill="url(#bg)"/>
+  <rect x="2.5" y="2.5" width="95" height="95" rx="20" fill="none"
+        stroke="#BC934F" stroke-opacity=".5" stroke-width="1.5"/>
+
+  <!-- коронка: диоксид циркония, полная анатомия -->
+  <path fill="url(#zr)" d="M31 31 C31 18 38.5 12.5 45.5 13.5
+    C47.5 13.8 49 15 50 16.8 C51 15 52.5 13.8 54.5 13.5
+    C61.5 12.5 69 18 69 31 C69 41 64 46.5 61.5 50 H38.5
+    C36 46.5 31 41 31 31 Z"/>
+  <!-- блик на коронке -->
+  <path fill="#FFFFFF" opacity=".55" d="M36.5 27 C36.5 19.5 40.5 16 44.5 15.4
+    C41.8 17.2 39.8 20.6 39.6 26 C39.4 31.4 41 36.4 43.5 39.8 L38.9 39.8
+    C37.5 36.4 36.5 32 36.5 27 Z"/>
+
+  <!-- золотое основание -->
+  <path fill="url(#au)" d="M38.5 50 H61.5 L58.5 58 H41.5 Z"/>
+
+  <!-- винт импланта из ZrO2 -->
+  <path fill="url(#zr)" d="M41.5 58 h17 v15 c0 8-4 13-8.5 13 s-8.5-5-8.5-13 Z"/>
+  <!-- резьба -->
+  <g clip-path="url(#screw)" stroke="#B8AE97" stroke-width="3.4" fill="none" stroke-linecap="round">
+    <path d="M38 63.5 h24" opacity=".9"/>
+    <path d="M38 70.5 h24" opacity=".8"/>
+    <path d="M38 77.5 h24" opacity=".7"/>
+  </g>
 </svg>

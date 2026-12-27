@@ -322,13 +322,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .section { padding-block: clamp(52px, 6vw, 84px); }
 .section--alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
 
-/* секция дипломов — деликатная светлая текстура */
-.section--paper {
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.78) 100%),
-    url(../img/arts/bg-certs-light.jpg) center / cover no-repeat;
-}
-
 .section-head { max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
 .section-head p { color: var(--muted); font-size: 16.5px; }
 .section-head p:last-child { margin-bottom: 0; }
@@ -523,14 +516,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .cta-band__text p:last-child { color: #C9C6C0; margin: 0; }
 .cta-band__btn { flex: none; }
 
-/* ------------------------------------------------------------ дипломы --- */
-.certs {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 460px));
-  justify-content: center;
-  gap: 26px;
-}
-
 /* ----------------------------------------- текстовая страница (политика) --- */
 .page-hero {
   background:
@@ -550,34 +535,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .policy ul { margin: 0 0 14px; padding-left: 22px; }
 .policy li { line-height: 1.6; margin-bottom: 7px; }
 .policy-meta { font-size: 14px; color: var(--muted); }
-
-
-.cert {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 18px;
-  box-shadow: var(--shadow-s);
-  text-align: center;
-}
-.cert img {
-  width: 100%;
-  border-radius: var(--radius-s);
-  border: 1px solid var(--line);
-}
-.cert p {
-  margin: 14px 0 0;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--charcoal);
-}
-
-.certs__note {
-  text-align: center;
-  color: var(--muted);
-  font-size: 13.5px;
-  margin-top: 22px;
-}
 
 /* ------------------------------------------------------ контакты+форма --- */
 .contacts-grid {
@@ -895,7 +852,6 @@ a.soc:hover {
 
   .cards { grid-template-columns: 1fr; }
   .caps { grid-template-columns: 1fr; }
-  .certs { grid-template-columns: 1fr; }
 
   .brand { gap: 12px; }
   .brand__logo { width: 54px; height: 54px; }
