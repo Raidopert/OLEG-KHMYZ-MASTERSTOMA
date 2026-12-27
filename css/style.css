@@ -260,13 +260,14 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .hero {
   background:
     radial-gradient(1100px 420px at 85% -10%, var(--gold-soft), transparent 65%),
-    linear-gradient(180deg, #FFFFFF 0%, var(--bg-alt) 100%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(247, 246, 243, 0.92) 100%),
+    url(../img/arts/bg-hero-sketch.jpg) center / cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
 
 .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.9fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(28px, 5vw, 64px);
   padding-block: clamp(52px, 7vw, 96px);
@@ -286,44 +287,53 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
   margin-top: 28px;
 }
 
-/* крупный знак лаборатории справа */
-.hero__medal {
+/* крупное фото мастера справа */
+.hero__photo {
+  position: relative;
   margin: 0;
-  justify-self: center;
-  text-align: center;
-  width: min(320px, 78vw);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 1px solid var(--gold-line);
-  background:
-    radial-gradient(circle at 50% 38%, #FFFFFF 0%, var(--gold-soft) 78%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
+  border-radius: var(--radius);
   box-shadow: var(--shadow);
-  padding: 8%;
 }
-.hero__medal img { width: 72%; margin-inline: auto; }
-.hero__medal-name {
+.hero__photo > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+.hero__photo-card {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius-s);
+  box-shadow: var(--shadow-s);
+  padding: 9px 16px 9px 11px;
+  max-width: calc(100% - 32px);
+}
+.hero__photo-card-logo { width: 44px; height: 44px; flex: none; }
+.hero__photo-card-text { display: flex; flex-direction: column; line-height: 1.3; }
+.hero__photo-card-text strong {
   font-family: var(--serif);
-  font-size: 25px;
-  font-weight: 700;
+  font-size: 17px;
   color: var(--charcoal);
-  line-height: 1.1;
-  margin-top: 6px;
 }
-.hero__medal-role {
-  font-size: 12.5px;
-  color: var(--muted);
-  letter-spacing: 0.06em;
-  margin: 0;
-}
+.hero__photo-card-text small { font-size: 11.5px; color: var(--muted); }
 
 /* ------------------------------------------------------------ секции --- */
 .section { padding-block: clamp(52px, 6vw, 84px); }
 .section--alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
+
+/* секция дипломов — деликатная светлая текстура */
+.section--paper {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.78) 100%),
+    url(../img/arts/bg-certs-light.jpg) center / cover no-repeat;
+}
 
 .section-head { max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
 .section-head p { color: var(--muted); font-size: 16.5px; }
@@ -366,6 +376,28 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 .card h3 { margin-bottom: 8px; }
 .card p { margin: 0; font-size: 15px; color: var(--text); }
 
+/* фотополоса артов над карточками */
+.strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.strip li {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-s);
+}
+.strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 16 / 10;
+  transition: transform .3s ease;
+}
+.strip li:hover img { transform: scale(1.04); }
+
 /* ----------------------------------------------- возможности (плитки) --- */
 .caps {
   display: grid;
@@ -405,6 +437,22 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
   border-radius: 999px;
   padding: 3px 10px;
 }
+
+/* витрина из тёмных артов над плитками */
+.showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 18px;
+  margin-bottom: clamp(30px, 4vw, 46px);
+}
+.showcase__item {
+  margin: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-s);
+}
+.showcase__item img { width: 100%; height: 100%; object-fit: cover; }
 
 /* -------------------------------------------------------------- прайс --- */
 .price-table-wrap {
@@ -458,6 +506,28 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
   color: var(--muted);
   margin-top: 16px;
 }
+
+/* тёмная CTA-полоса с золотым зубом */
+.cta-band {
+  background:
+    linear-gradient(90deg, rgba(33, 33, 36, 0.95) 0%, rgba(33, 33, 36, 0.70) 50%, rgba(33, 33, 36, 0.15) 100%),
+    url(../img/arts/cta-gold-dark.jpg) center / cover no-repeat;
+  background-color: var(--bg-dark);
+  color: #fff;
+  padding-block: clamp(48px, 6vw, 84px);
+}
+.cta-band__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  flex-wrap: wrap;
+}
+.cta-band__text { max-width: 660px; }
+.cta-band__text .eyebrow { color: var(--gold-2); }
+.cta-band__text h2 { color: #fff; }
+.cta-band__text p:last-child { color: #C9C6C0; margin: 0; }
+.cta-band__btn { flex: none; }
 
 /* ------------------------------------------------------------ дипломы --- */
 .certs {
@@ -694,7 +764,10 @@ a.soc:hover {
 
 /* -------------------------------------------------------------- футер --- */
 .footer {
-  background: var(--bg-dark);
+  background:
+    linear-gradient(180deg, rgba(33, 33, 36, 0.93) 0%, rgba(33, 33, 36, 0.97) 100%),
+    url(../img/arts/bg-footer-dark.jpg) center / cover no-repeat;
+  background-color: var(--bg-dark);
   color: #B9B6B0;
   font-size: 14.5px;
   padding-top: clamp(44px, 5vw, 64px);
@@ -817,6 +890,8 @@ a.soc:hover {
   }
   .hero__lead { margin-inline: auto; }
   .hero__actions { justify-content: center; }
+  .hero__photo { max-width: 620px; margin-inline: auto; }
+  .showcase { grid-template-columns: 1fr 1fr; }
 
   .contacts-grid { grid-template-columns: 1fr; }
 }
@@ -833,8 +908,20 @@ a.soc:hover {
   .brand__name { font-size: 20px; }
   .brand__tagline { display: none; }
 
-  .hero__medal { width: min(240px, 80vw); }
+  .strip { grid-template-columns: 1fr; }
+  .hero__photo-card { padding: 7px 12px 7px 9px; gap: 9px; }
+  .hero__photo-card-logo { width: 36px; height: 36px; }
+  .hero__photo-card-text strong { font-size: 15px; }
+  .hero__photo-card-text small { font-size: 10.5px; }
   .hero__actions .btn { width: 100%; }
+  .cta-band {
+    background:
+      linear-gradient(rgba(33, 33, 36, 0.92), rgba(33, 33, 36, 0.92)),
+      url(../img/arts/cta-gold-dark.jpg) center / cover no-repeat;
+    text-align: center;
+  }
+  .cta-band__inner { justify-content: center; }
+  .cta-band__btn { width: 100%; }
 
   .form-grid { grid-template-columns: 1fr; }
   .footer__grid { grid-template-columns: 1fr; gap: 26px; }

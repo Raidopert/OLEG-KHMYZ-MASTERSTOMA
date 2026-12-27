@@ -95,10 +95,15 @@
         </div>
       </div>
 
-      <figure class="hero__medal anim-up">
-        <img src="img/logo.svg" alt="Знак лаборатории Oleg Khmyz">
-        <figcaption class="hero__medal-name">Oleg Khmyz</figcaption>
-        <p class="hero__medal-role">руководитель лаборатории, зубной техник</p>
+      <figure class="hero__photo anim-up">
+        <img src="img/arts/hero-hands.jpg" alt="Зубной техник с гипсовой моделью и керамическими коронками" width="1344" height="768" fetchpriority="high">
+        <figcaption class="hero__photo-card">
+          <img class="hero__photo-card-logo" src="img/logo.svg" alt="" width="64" height="64">
+          <span class="hero__photo-card-text">
+            <strong>Oleg Khmyz</strong>
+            <small>руководитель лаборатории, зубной техник</small>
+          </span>
+        </figcaption>
       </figure>
     </div>
   </section>
@@ -110,6 +115,12 @@
         <p class="eyebrow">Коротко о главном</p>
         <h2>Почему с нами удобно работать</h2>
       </div>
+
+      <ul class="strip">
+        <li><img src="img/arts/crown-macro.jpg" alt="Керамическая коронка крупным планом в пинцете" loading="lazy" width="900" height="514"></li>
+        <li><img src="img/arts/crowns-light.jpg" alt="Керамические коронки на светлой поверхности" loading="lazy" width="900" height="514"></li>
+        <li><img src="img/arts/teeth-row.jpg" alt="Естественный зубной ряд крупным планом" loading="lazy" width="900" height="514"></li>
+      </ul>
 
       <ul class="cards">
         <li class="card">
@@ -166,6 +177,15 @@
         <p class="eyebrow">Услуги и цены · прайс от 1 марта 2026 года</p>
         <h2>Возможности лаборатории и прайс-лист</h2>
         <p>Восемь технологических направлений и полный прейскурант из 34 позиций. Цены указаны в рублях за единицу работы; при больших объёмах условия обсуждаются индивидуально.</p>
+      </div>
+
+      <div class="showcase">
+        <figure class="showcase__item showcase__item--wide">
+          <img src="img/arts/crowns-dark.jpg" alt="Керамические коронки на тёмной глянцевой поверхности с золотым светом" loading="lazy" width="1344" height="768">
+        </figure>
+        <figure class="showcase__item">
+          <img src="img/arts/crown-3d.jpg" alt="Коронка из диоксида циркония, объёмное изображение с золотой подсветкой" loading="lazy" width="1000" height="571">
+        </figure>
       </div>
 
       <ul class="caps">
@@ -287,8 +307,20 @@
     </div>
   </section>
 
+  <!-- ============================== CTA-ПОЛОСА ============================== -->
+  <section class="cta-band" aria-label="Обсуждение работы">
+    <div class="container cta-band__inner">
+      <div class="cta-band__text">
+        <p class="eyebrow">Сложные и комбинированные работы</p>
+        <h2>Обсудим вашу клиническую ситуацию</h2>
+        <p>Пришлите снимок или модель — предложим конструкцию, подберём материал и назовём точную цену по прайс-листу.</p>
+      </div>
+      <a class="btn btn--primary cta-band__btn" href="#contacts">Оставить заявку</a>
+    </div>
+  </section>
+
   <!-- ============================== ДИПЛОМЫ ============================== -->
-  <section class="section" id="certs">
+  <section class="section section--paper" id="certs">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Документы</p>
