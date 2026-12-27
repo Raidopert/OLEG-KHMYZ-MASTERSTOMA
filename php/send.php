@@ -34,7 +34,7 @@ const OWNER_EMAIL = 'Ole-Khmyz@yandex.ru';
  *  Reg.ru ящик на домене сайта, например no-reply@ваш-домен.ru, и указывать
  *  его здесь. Письма «с самих себя» (в пределах домена) доставляются без
  *  проблем со SPF/DKIM. */
-const FROM_EMAIL = 'no-reply@ваш-домен.ru';
+const FROM_EMAIL = 'no-reply@stoma-master.ru';
 
 /** Имя отправителя в письме. */
 const FROM_NAME = 'Сайт лаборатории Oleg Khmyz';
@@ -164,7 +164,11 @@ $emailBody =
 
 /* --------------------------------------- 5. отправка: Telegram + письмо */
 
-$telegramSent = sendTelegram($telegramText);
+// Если токен/чат-ид ещё не заполнены (заглушки), Telegram пропускаем —
+// заявка всё равно уходит письмом на почту владельца.
+$telegramConfigured = strpos(TELEGRAM_BOT_TOKEN, 'ВСТАВЬТЕ') !== 0
+    && strpos(TELEGRAM_CHAT_ID, 'ВСТАВЬТЕ') !== 0;
+$telegramSent = $telegramConfigured ? sendTelegram($telegramText) : false;
 $emailSent    = sendEmail($subject, $emailBody, $post['email']);
 
 /* --------------------------------------------------------------------------------
