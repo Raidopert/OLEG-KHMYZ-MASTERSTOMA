@@ -5,5 +5,5 @@ Allow: /
 Disallow: /php/
 Disallow: /404.html
 
-# Карта сайта добавляется после привязки домена:
-# Sitemap: https://ваш-домен.ru/sitemap.xml
+# Карта сайта
+Sitemap: https://stoma-master.ru/sitemap.xml
